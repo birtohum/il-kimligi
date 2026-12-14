@@ -11,7 +11,7 @@
 "net_binde": -4.19,
 "pm": 20.1,
 "pm_gun": 221,
-"deprem": 1506,
+"deprem": 1523,
 "deprem_max": 5.0,
 "yangin": 882,
 "yangin_orman": 49,
@@ -75,7 +75,7 @@
 "net_binde": -10.23,
 "pm": null,
 "pm_gun": 65,
-"deprem": 871,
+"deprem": 864,
 "deprem_max": 4.2,
 "yangin": 423,
 "yangin_orman": 6,
@@ -131,7 +131,7 @@
 "net_binde": -3.53,
 "pm": null,
 "pm_gun": null,
-"deprem": 271,
+"deprem": 281,
 "deprem_max": 4.1,
 "yangin": 673,
 "yangin_orman": 62,
@@ -246,7 +246,7 @@
 "net_binde": -1.44,
 "pm": 22.8,
 "pm_gun": 243,
-"deprem": 58,
+"deprem": 59,
 "deprem_max": 3.8,
 "yangin": 81,
 "yangin_orman": 3,
@@ -310,7 +310,7 @@
 "net_binde": 5.89,
 "pm": 12.5,
 "pm_gun": 91,
-"deprem": 701,
+"deprem": 697,
 "deprem_max": 3.9,
 "yangin": 290,
 "yangin_orman": 3,
@@ -374,7 +374,7 @@
 "net_binde": 9.46,
 "pm": 16.2,
 "pm_gun": 189,
-"deprem": 325,
+"deprem": 322,
 "deprem_max": 4.3,
 "yangin": 328,
 "yangin_orman": 200,
@@ -498,7 +498,7 @@
 "net_binde": 5.51,
 "pm": null,
 "pm_gun": null,
-"deprem": 372,
+"deprem": 361,
 "deprem_max": 3.9,
 "yangin": 223,
 "yangin_orman": 48,
@@ -562,7 +562,7 @@
 "net_binde": 4.71,
 "pm": 15.4,
 "pm_gun": 112,
-"deprem": 7618,
+"deprem": 7166,
 "deprem_max": 4.9,
 "yangin": 346,
 "yangin_orman": 50,
@@ -717,8 +717,8 @@
 "gun21a_dk": 453,
 "uclar": [
 "Geceleri en hızlı aydınlanan 8. il",
-"En çok deprem kaydedilen 20. il",
-"Uydunun en az sıcak nokta gördüğü 20. il"
+"Uydunun en az sıcak nokta gördüğü 20. il",
+"En çok deprem kaydedilen 21. il"
 ]
 },
 {
@@ -733,7 +733,7 @@
 "net_binde": -13.92,
 "pm": null,
 "pm_gun": null,
-"deprem": 167,
+"deprem": 173,
 "deprem_max": 4.3,
 "yangin": 78,
 "yangin_orman": 3,
@@ -784,8 +784,8 @@
 "net_binde": 5.84,
 "pm": 17.0,
 "pm_gun": 143,
-"deprem": 312,
-"deprem_max": 3.3,
+"deprem": 388,
+"deprem_max": 4.3,
 "yangin": 35,
 "yangin_orman": 9,
 "yangin_yil": 2025,
@@ -825,7 +825,7 @@
 "uclar": [
 "En çok göç alan 10. il",
 "Uydunun en az sıcak nokta gördüğü 14. il",
-"Havası en kirli 20. il"
+"En çok deprem kaydedilen 17. il"
 ]
 },
 {
@@ -840,7 +840,7 @@
 "net_binde": 1.95,
 "pm": 16.0,
 "pm_gun": 116,
-"deprem": 95,
+"deprem": 94,
 "deprem_max": 3.1,
 "yangin": 42,
 "yangin_orman": 0,
@@ -891,7 +891,7 @@
 "net_binde": 5.41,
 "pm": 21.8,
 "pm_gun": 245,
-"deprem": 290,
+"deprem": 289,
 "deprem_max": 4.0,
 "yangin": 533,
 "yangin_orman": 309,
@@ -955,7 +955,7 @@
 "net_binde": 9.45,
 "pm": 13.9,
 "pm_gun": 114,
-"deprem": 725,
+"deprem": 711,
 "deprem_max": 3.7,
 "yangin": 550,
 "yangin_orman": 310,
@@ -1083,7 +1083,7 @@
 "net_binde": -7.99,
 "pm": 16.7,
 "pm_gun": 123,
-"deprem": 256,
+"deprem": 268,
 "deprem_max": 5.4,
 "yangin": 193,
 "yangin_orman": 1,
@@ -1124,7 +1124,7 @@
 "uclar": [
 "En çok göç veren 14. il",
 "Havası en kirli 22. il",
-"En çok deprem kaydedilen 27. il"
+"En çok deprem kaydedilen 26. il"
 ]
 },
 {
@@ -1139,7 +1139,7 @@
 "net_binde": 1.48,
 "pm": null,
 "pm_gun": 51,
-"deprem": 1067,
+"deprem": 1068,
 "deprem_max": 5.1,
 "yangin": 422,
 "yangin_orman": 151,
@@ -1187,7 +1187,7 @@
 "gun21a_dk": 495,
 "uclar": [
 "Sokakları en çok numarayla anılan 6. il",
-"En çok deprem kaydedilen 7. il",
+"En çok deprem kaydedilen 8. il",
 "Gece ışığı en az artan 9. il"
 ]
 },
@@ -1203,7 +1203,7 @@
 "net_binde": -7.05,
 "pm": 23.0,
 "pm_gun": 212,
-"deprem": 91,
+"deprem": 87,
 "deprem_max": 3.5,
 "yangin": 874,
 "yangin_orman": 0,
@@ -1267,7 +1267,7 @@
 "net_binde": 2.15,
 "pm": 19.2,
 "pm_gun": 197,
-"deprem": 13,
+"deprem": 11,
 "deprem_max": 2.5,
 "yangin": 373,
 "yangin_orman": 35,
@@ -1316,7 +1316,7 @@
 "uclar": [
 "Sokaklarında kadın adı en sık geçen 4. il",
 "Sokakları en çok adıyla anılan 7. il",
-"En az deprem kaydedilen 9. il"
+"En az deprem kaydedilen 8. il"
 ]
 },
 {
@@ -1331,7 +1331,7 @@
 "net_binde": -2.44,
 "pm": 12.3,
 "pm_gun": 54,
-"deprem": 913,
+"deprem": 909,
 "deprem_max": 4.7,
 "yangin": 117,
 "yangin_orman": 0,
@@ -1387,7 +1387,7 @@
 "net_binde": -0.38,
 "pm": 12.2,
 "pm_gun": 72,
-"deprem": 353,
+"deprem": 356,
 "deprem_max": 4.8,
 "yangin": 44,
 "yangin_orman": 0,
@@ -1431,8 +1431,8 @@
 "gun21a_dk": 459,
 "uclar": [
 "Havası en temiz 12. il",
-"En çok deprem kaydedilen 19. il",
-"Uydunun en az sıcak nokta gördüğü 19. il"
+"Uydunun en az sıcak nokta gördüğü 19. il",
+"En çok deprem kaydedilen 20. il"
 ]
 },
 {
@@ -1571,7 +1571,7 @@
 "net_binde": -0.47,
 "pm": null,
 "pm_gun": 69,
-"deprem": 198,
+"deprem": 194,
 "deprem_max": 4.6,
 "yangin": 221,
 "yangin_orman": 9,
@@ -1619,7 +1619,7 @@
 "gun21a_dk": 460,
 "uclar": [
 "Sokakları en çok numarayla anılan 11. il",
-"En çok deprem kaydedilen 29. il",
+"En çok deprem kaydedilen 30. il",
 "Uydunun en çok sıcak nokta gördüğü 31. il"
 ]
 },
@@ -1684,7 +1684,7 @@
 "uclar": [
 "Uydunun en az sıcak nokta gördüğü 6. il",
 "Havası en temiz 9. il",
-"En az deprem kaydedilen 15. il"
+"Geceleri en hızlı aydınlanan 15. il"
 ]
 },
 {
@@ -1795,7 +1795,7 @@
 "uclar": [
 "Geceleri en hızlı aydınlanan 9. il",
 "En çok göç veren 10. il",
-"En az deprem kaydedilen 23. il"
+"En az deprem kaydedilen 24. il"
 ]
 },
 {
@@ -1810,7 +1810,7 @@
 "net_binde": -7.48,
 "pm": 12.7,
 "pm_gun": 56,
-"deprem": 265,
+"deprem": 262,
 "deprem_max": 4.2,
 "yangin": 529,
 "yangin_orman": 218,
@@ -1874,7 +1874,7 @@
 "net_binde": 1.26,
 "pm": null,
 "pm_gun": null,
-"deprem": 116,
+"deprem": 117,
 "deprem_max": 2.7,
 "yangin": 106,
 "yangin_orman": 12,
@@ -1938,7 +1938,7 @@
 "net_binde": 0.48,
 "pm": 20.1,
 "pm_gun": 161,
-"deprem": 117,
+"deprem": 116,
 "deprem_max": 3.7,
 "yangin": 621,
 "yangin_orman": 410,
@@ -2002,7 +2002,7 @@
 "net_binde": -0.03,
 "pm": 15.9,
 "pm_gun": 151,
-"deprem": 103,
+"deprem": 101,
 "deprem_max": 2.8,
 "yangin": 109,
 "yangin_orman": 6,
@@ -2066,7 +2066,7 @@
 "net_binde": 4.38,
 "pm": 29.3,
 "pm_gun": 350,
-"deprem": 1057,
+"deprem": 1077,
 "deprem_max": 3.8,
 "yangin": 1771,
 "yangin_orman": 692,
@@ -2130,7 +2130,7 @@
 "net_binde": -20.77,
 "pm": 18.0,
 "pm_gun": 157,
-"deprem": 72,
+"deprem": 74,
 "deprem_max": 4.3,
 "yangin": 52,
 "yangin_orman": 0,
@@ -2318,7 +2318,7 @@
 "net_binde": 5.38,
 "pm": 10.2,
 "pm_gun": 50,
-"deprem": 45,
+"deprem": 44,
 "deprem_max": 1.9,
 "yangin": 127,
 "yangin_orman": 3,
@@ -2382,7 +2382,7 @@
 "net_binde": -1.9,
 "pm": 8.2,
 "pm_gun": 49,
-"deprem": 92,
+"deprem": 91,
 "deprem_max": 2.7,
 "yangin": 75,
 "yangin_orman": 0,
@@ -2510,7 +2510,7 @@
 "net_binde": -0.64,
 "pm": 18.9,
 "pm_gun": 166,
-"deprem": 408,
+"deprem": 411,
 "deprem_max": 3.9,
 "yangin": 775,
 "yangin_orman": 24,
@@ -2574,7 +2574,7 @@
 "net_binde": -3.62,
 "pm": 12.4,
 "pm_gun": 89,
-"deprem": 2393,
+"deprem": 2338,
 "deprem_max": 4.7,
 "yangin": 34,
 "yangin_orman": 5,
@@ -2621,7 +2621,7 @@
 "bat21h": "20:30",
 "gun21a_dk": 496,
 "uclar": [
-"En çok deprem kaydedilen 3. il",
+"En çok deprem kaydedilen 4. il",
 "Sokaklarında kadın adı en nadir geçen 8. il",
 "Sokakları en çok adıyla anılan 12. il"
 ]
@@ -2638,7 +2638,7 @@
 "net_binde": -6.57,
 "pm": null,
 "pm_gun": null,
-"deprem": 3181,
+"deprem": 3104,
 "deprem_max": 5.4,
 "yangin": 228,
 "yangin_orman": 6,
@@ -2698,7 +2698,7 @@
 "net_binde": 0.83,
 "pm": 14.0,
 "pm_gun": 101,
-"deprem": 923,
+"deprem": 925,
 "deprem_max": 3.9,
 "yangin": 489,
 "yangin_orman": 198,
@@ -2762,7 +2762,7 @@
 "net_binde": -5.71,
 "pm": 15.7,
 "pm_gun": 73,
-"deprem": 2379,
+"deprem": 2387,
 "deprem_max": 4.6,
 "yangin": 708,
 "yangin_orman": 98,
@@ -2810,7 +2810,7 @@
 "gun21a_dk": 463,
 "uclar": [
 "Sokaklarında kadın adı en nadir geçen 2. il",
-"En çok deprem kaydedilen 4. il",
+"En çok deprem kaydedilen 3. il",
 "Uydunun en çok sıcak nokta gördüğü 7. il"
 ]
 },
@@ -2890,7 +2890,7 @@
 "net_binde": 11.06,
 "pm": null,
 "pm_gun": null,
-"deprem": 2088,
+"deprem": 2114,
 "deprem_max": 4.6,
 "yangin": 224,
 "yangin_orman": 185,
@@ -2954,7 +2954,7 @@
 "net_binde": -21.91,
 "pm": null,
 "pm_gun": null,
-"deprem": 137,
+"deprem": 136,
 "deprem_max": 4.1,
 "yangin": 90,
 "yangin_orman": 0,
@@ -3005,7 +3005,7 @@
 "net_binde": -0.63,
 "pm": null,
 "pm_gun": null,
-"deprem": 6,
+"deprem": 5,
 "deprem_max": 1.9,
 "yangin": 71,
 "yangin_orman": 0,
@@ -3052,8 +3052,8 @@
 "bat21h": "20:09",
 "gun21a_dk": 475,
 "uclar": [
+"En az deprem kaydedilen 4. il",
 "Sokaklarında kadın adı en nadir geçen 4. il",
-"En az deprem kaydedilen 5. il",
 "Sokakları en çok adıyla anılan 20. il"
 ]
 },
@@ -3245,7 +3245,7 @@
 "net_binde": 6.24,
 "pm": 20.4,
 "pm_gun": 272,
-"deprem": 81,
+"deprem": 82,
 "deprem_max": 3.6,
 "yangin": 258,
 "yangin_orman": 225,
@@ -3309,7 +3309,7 @@
 "net_binde": 0.11,
 "pm": 14.0,
 "pm_gun": 110,
-"deprem": 23,
+"deprem": 21,
 "deprem_max": 3.8,
 "yangin": 196,
 "yangin_orman": 11,
@@ -3357,7 +3357,7 @@
 "gun21a_dk": 477,
 "uclar": [
 "Sokaklarında kadın adı en nadir geçen 7. il",
-"En az deprem kaydedilen 14. il",
+"En az deprem kaydedilen 12. il",
 "Havası en temiz 20. il"
 ]
 },
@@ -3373,8 +3373,8 @@
 "net_binde": -12.36,
 "pm": null,
 "pm_gun": null,
-"deprem": 63,
-"deprem_max": 2.8,
+"deprem": 65,
+"deprem_max": 3.6,
 "yangin": 119,
 "yangin_orman": 2,
 "yangin_yil": 2025,
@@ -3409,7 +3409,7 @@
 "uclar": [
 "En çok göç veren 9. il",
 "Geceleri en hızlı aydınlanan 20. il",
-"En az deprem kaydedilen 30. il"
+"En az deprem kaydedilen 31. il"
 ]
 },
 {
@@ -3480,7 +3480,7 @@
 "net_binde": -6.46,
 "pm": 16.3,
 "pm_gun": 140,
-"deprem": 292,
+"deprem": 287,
 "deprem_max": 3.7,
 "yangin": 246,
 "yangin_orman": 1,
@@ -3608,7 +3608,7 @@
 "net_binde": -4.99,
 "pm": 18.9,
 "pm_gun": 161,
-"deprem": 245,
+"deprem": 244,
 "deprem_max": 5.3,
 "yangin": 94,
 "yangin_orman": 4,
@@ -3736,7 +3736,7 @@
 "net_binde": 1.86,
 "pm": null,
 "pm_gun": null,
-"deprem": 173,
+"deprem": 197,
 "deprem_max": 3.3,
 "yangin": 15,
 "yangin_orman": 0,
@@ -3800,7 +3800,7 @@
 "net_binde": -6.57,
 "pm": 23.6,
 "pm_gun": 182,
-"deprem": 72,
+"deprem": 73,
 "deprem_max": 5.3,
 "yangin": 4438,
 "yangin_orman": 1,
@@ -3924,7 +3924,7 @@
 "net_binde": -14.64,
 "pm": null,
 "pm_gun": 141,
-"deprem": 364,
+"deprem": 359,
 "deprem_max": 5.1,
 "yangin": 63,
 "yangin_orman": 0,
@@ -3959,7 +3959,7 @@
 "gun21a_dk": 440,
 "uclar": [
 "En çok göç veren 7. il",
-"En çok deprem kaydedilen 18. il",
+"En çok deprem kaydedilen 19. il",
 "Uydunun en az sıcak nokta gördüğü 24. il"
 ]
 },
@@ -3975,7 +3975,7 @@
 "net_binde": -14.91,
 "pm": 11.3,
 "pm_gun": 67,
-"deprem": 101,
+"deprem": 98,
 "deprem_max": 2.8,
 "yangin": 149,
 "yangin_orman": 0,
@@ -4099,7 +4099,7 @@
 "net_binde": -1.63,
 "pm": 18.5,
 "pm_gun": 181,
-"deprem": 35,
+"deprem": 25,
 "deprem_max": 1.9,
 "yangin": 96,
 "yangin_orman": 0,
@@ -4135,7 +4135,7 @@
 "uclar": [
 "Geceleri en hızlı aydınlanan 3. il",
 "Havası en kirli 16. il",
-"En az deprem kaydedilen 19. il"
+"En az deprem kaydedilen 16. il"
 ]
 },
 {
@@ -4201,7 +4201,7 @@
 "net_binde": -0.86,
 "pm": 12.2,
 "pm_gun": 64,
-"deprem": 22,
+"deprem": 23,
 "deprem_max": 2.3,
 "yangin": 56,
 "yangin_orman": 15,
@@ -4237,7 +4237,7 @@
 "uclar": [
 "Geceleri en hızlı aydınlanan 10. il",
 "Havası en temiz 12. il",
-"En az deprem kaydedilen 12. il"
+"En az deprem kaydedilen 14. il"
 ]
 },
 {
@@ -4252,7 +4252,7 @@
 "net_binde": -5.65,
 "pm": 9.8,
 "pm_gun": 64,
-"deprem": 150,
+"deprem": 152,
 "deprem_max": 2.8,
 "yangin": 61,
 "yangin_orman": 0,
@@ -4312,7 +4312,7 @@
 "net_binde": -2.9,
 "pm": 24.8,
 "pm_gun": 178,
-"deprem": 16,
+"deprem": 17,
 "deprem_max": 1.6,
 "yangin": 81,
 "yangin_orman": 0,
@@ -4420,8 +4420,8 @@
 "gun21a_dk": 441,
 "uclar": [
 "Havası en kirli 3. il",
-"En az deprem kaydedilen 18. il",
-"Gece ışığı en az artan 18. il"
+"Gece ışığı en az artan 18. il",
+"En az deprem kaydedilen 19. il"
 ]
 },
 {
@@ -4548,7 +4548,7 @@
 "net_binde": -10.08,
 "pm": 39.7,
 "pm_gun": 218,
-"deprem": 13,
+"deprem": 14,
 "deprem_max": 3.0,
 "yangin": 227,
 "yangin_orman": 0,
@@ -4608,7 +4608,7 @@
 "net_binde": 16.66,
 "pm": 13.4,
 "pm_gun": 90,
-"deprem": 178,
+"deprem": 179,
 "deprem_max": 3.2,
 "yangin": 4,
 "yangin_orman": 2,
@@ -4672,7 +4672,7 @@
 "net_binde": 2.9,
 "pm": 15.9,
 "pm_gun": 138,
-"deprem": 16,
+"deprem": 15,
 "deprem_max": 1.8,
 "yangin": 536,
 "yangin_orman": 468,
@@ -4711,7 +4711,7 @@
 "bat21h": "20:25",
 "gun21a_dk": 491,
 "uclar": [
-"En az deprem kaydedilen 11. il",
+"En az deprem kaydedilen 10. il",
 "Uydunun en çok sıcak nokta gördüğü 11. il",
 "En çok göç alan 22. il"
 ]
@@ -4779,7 +4779,7 @@
 "net_binde": -1.68,
 "pm": null,
 "pm_gun": null,
-"deprem": 140,
+"deprem": 141,
 "deprem_max": 3.5,
 "yangin": 346,
 "yangin_orman": 14,
@@ -4839,7 +4839,7 @@
 "net_binde": 5.17,
 "pm": 23.5,
 "pm_gun": 160,
-"deprem": 66,
+"deprem": 65,
 "deprem_max": 3.0,
 "yangin": 6,
 "yangin_orman": 3,
